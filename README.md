@@ -1,5 +1,4 @@
 # Hybrid-Classification-Framework-for-HAR-Using-Madgwick
-# 🧠 Lightweight Human Activity Recognition with Madgwick Fusion + HARLightNet
 
 ## 📌 Overview
 
